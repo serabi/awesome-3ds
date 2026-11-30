@@ -89,6 +89,7 @@ Native ports built from decompilation and recompilation projects.
 - [Freeciv 3DS](https://github.com/infosecanalyst-creator/freeciv-3ds) - An open-source empire-building strategy game, with a touch map and stereoscopic 3D.
 - [Micropolis 3DS](https://github.com/infosecanalyst-creator/micropolis-3ds) - An open-source SimCity with a touch-screen builder and a stereoscopic 3D city (New 3DS only).
 - [Mutiny 3DS](https://github.com/EstebanPdN/mutiny-3ds) - Nitrome's turn-based pirate artillery game, with a two-screen touch interface.
+- [Silent Hill 2 3DS](https://github.com/ankushKun/sh23ds) - Native port of the PC Director's Cut for New and Old 3DS, from your own copy of the game.
 
 ### Shooters
 
@@ -142,6 +143,8 @@ Native ports built from decompilation and recompilation projects.
 - [ControlMole](https://github.com/skrimby1/controlmole-3ds) - Play time limiter with a Luma3DS plugin that pauses games at your daily limit or bedtime. A cute mole tracks your screentime and tells you to go to bed when needed.
 - [3DS-CLI](https://github.com/cmdada/3DS-CLI) - RISC-V Linux with a dual-screen terminal.
 - [NTR-HR](https://github.com/xzn/ntr-hr) - Streams the console to a PC at higher frame rates than stock NTR (New 3DS only).
+- [3ds-recorder](https://github.com/BolgarMaxym97/3ds-recorder) - Luma3DS sysmodule that records both screens with sound, converts to MP4 on the console and sends them to a phone over Wi-Fi via QR code.
+- [ClouDS-Music](https://github.com/cadl/ClouDS-Music) - NetEase Cloud Music client with dual-screen playback, lyrics, search and SD caching.
 
 ## Save Management
 
@@ -153,6 +156,7 @@ Native ports built from decompilation and recompilation projects.
 ## Customization
 
 - [Anemone3DS](https://github.com/astronautlevel2/Anemone3DS) - Theme and boot splash manager.
+- [3DSort](https://github.com/SalustLab/3DSort) - Rearrange the HOME menu from your PC with drag and drop, with a backup before every write.
 
 ## Emulators
 
@@ -165,7 +169,6 @@ Native ports built from decompilation and recompilation projects.
 - [DaedalusX64 3DS](https://github.com/masterfeizz/DaedalusX64-3DS) - Nintendo 64 emulator.
 - [ScummVM](https://github.com/scummvm/scummvm) - Engine for classic point-and-click adventure games.
 - [DOSBox 3DS](https://github.com/MrHuu/dosbox-3ds) - DOS emulator.
-- [PokeDaisy](https://github.com/lidor30/pokedaisy) - Game Boy, Game Boy Color and GBA player that started on Android, but now is running on 3DS! Its live companion for Pokemon games runs on the bottom screen and works with some ROM hacks.
 
 ### On Other Platforms
 
