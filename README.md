@@ -169,6 +169,7 @@ Native ports built from decompilation and recompilation projects.
 - [ScummVM](https://github.com/scummvm/scummvm) - Engine for classic point-and-click adventure games.
 - [DOSBox 3DS](https://github.com/MrHuu/dosbox-3ds) - DOS emulator.
 - [PokeDaisy](https://pokedaisy.com/) - Game Boy, Game Boy Color and GBA player that started on Android, but now is running on 3DS! Its live companion for Pokemon games runs on the bottom screen and works with some ROM hacks.
+- [gpSP 3D](https://github.com/bheppe/gpsp-3d) - Game Boy Advance emulator that gives each background layer its own depth on the 3D screen.
 
 ### On Other Platforms
 
