@@ -74,7 +74,7 @@ Native ports built from decompilation and recompilation projects.
 
 - [SV3DS](https://github.com/gonzalo-araoz/SV3DS-releases) - Stardew Valley 1.6, converted on the console from your Steam or GOG files.
 - [HK3DS](https://github.com/silviognotti/HK3DS) - Hollow Knight with the whole map, all bosses and an HD build for the New 3DS.
-- [Cinnamon](https://github.com/Project-Sunshine-Native/cinnamon) - GameMaker runner that plays Deltarune and other GameMaker games.
+- [Cinnamon](https://github.com/Project-Sunshine-Native/cinnamon-runner) - GameMaker runner that plays Deltarune and other GameMaker games.
 - [Needy Girl Overdose 3DS](https://github.com/Mirezepam/needy-girl-overdose-3ds-rom) - Needy Girl Overdose with dual-screen play.
 - [DevilutionX](https://github.com/diasurgical/DevilutionX) - Diablo and Hellfire.
 - [LEGO Island](https://github.com/isledecomp/isle-portable) - The 1997 game, built from its decompilation.
@@ -86,8 +86,7 @@ Native ports built from decompilation and recompilation projects.
 - [Bugdom](https://github.com/carrotcreamsoup/Bugdom) - Pangea Software's 3D platformer.
 - [Cro-Mag Rally](https://github.com/carrotcreamsoup/CroMagRally) - Pangea Software's kart racer.
 - [Raptor](https://github.com/RetroGamer02/raptor-consoles) - Call of the Shadows, rebuilt from reverse-engineered source.
-- [Freeciv 3DS](https://github.com/infosecanalyst-creator/freeciv-3ds) - An open-source empire-building strategy game, with a touch map and stereoscopic 3D.
-- [Micropolis 3DS](https://github.com/infosecanalyst-creator/micropolis-3ds) - An open-source SimCity with a touch-screen builder and a stereoscopic 3D city (New 3DS only).
+- [Freeciv 3DS](https://github.com/xPsycho999/freeciv3ds) - An open-source empire-building strategy game, with a touch map and AI opponents.
 - [Mutiny 3DS](https://github.com/EstebanPdN/mutiny-3ds) - Nitrome's turn-based pirate artillery game, with a two-screen touch interface.
 - [Silent Hill 2 3DS](https://github.com/ankushKun/sh23ds) - Native port of the PC Director's Cut for New and Old 3DS, from your own copy of the game.
 
