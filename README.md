@@ -11,6 +11,7 @@
   - [PC and Indie Games](#pc-and-indie-games)
   - [Shooters](#shooters)
   - [Fan Games and Demakes](#fan-games-and-demakes)
+- [Original Homebrew Games](#original-homebrew-games)
 - [Mods and Patches](#mods-and-patches)
 - [Apps](#apps)
 - [Save Management](#save-management)
@@ -73,7 +74,7 @@ Native ports built from decompilation and recompilation projects.
 ### PC and Indie Games
 
 - [SV3DS](https://github.com/gonzalo-araoz/SV3DS-releases) - Stardew Valley 1.6, converted on the console from your Steam or GOG files.
-- [HK3DS](https://github.com/silviognotti/HK3DS) - Hollow Knight with the whole map, all bosses and an HD build for the New 3DS.
+- [HK3DS](https://github.com/silviognotti/HK3DS) - Hollow Knight with the whole map, all bosses and an HD build for the New 3DS. A macOS setup launcher builds the required data from your own copy.
 - [Cinnamon](https://github.com/Project-Sunshine-Native/cinnamon-runner) - GameMaker runner that plays Deltarune and other GameMaker games.
 - [Needy Girl Overdose 3DS](https://github.com/Mirezepam/needy-girl-overdose-3ds-rom) - Needy Girl Overdose with dual-screen play.
 - [DevilutionX](https://github.com/diasurgical/DevilutionX) - Diablo and Hellfire.
@@ -115,6 +116,11 @@ Native ports built from decompilation and recompilation projects.
 - [Craftus Reloaded](https://github.com/RSDuck/craftus_reloaded) - Minecraft-style voxel sandbox.
 - [Legend of Doom 3DS](https://github.com/EstebanPdN/legend-of-doom-3ds) - First-person Zelda adventure on GZDoom (New 3DS only).
 
+## Original Homebrew Games
+
+- [sseekk](https://parakalo.itch.io/sseekk) - Touchscreen word searches with themed levels.
+- [OKNO](https://github.com/StepanMudra/okno) - English and Czech memory puzzler with stereoscopic clues in later rooms, available in beta.
+
 ## Mods and Patches
 
 - [CTGP-7](https://ctgp-7.github.io) - Mario Kart 7 modpack with new tracks, characters and online play.
@@ -144,6 +150,7 @@ Native ports built from decompilation and recompilation projects.
 - [NTR-HR](https://github.com/xzn/ntr-hr) - Streams the console to a PC at higher frame rates than stock NTR (New 3DS only).
 - [3ds-recorder](https://github.com/BolgarMaxym97/3ds-recorder) - Luma3DS sysmodule that records both screens with sound, converts to MP4 on the console and sends them to a phone over Wi-Fi via QR code.
 - [ClouDS-Music](https://github.com/cadl/ClouDS-Music) - NetEase Cloud Music client with dual-screen playback, lyrics, search and SD caching.
+- [GameVault Nintendo 3DS Exporter](https://github.com/domhit/GameVault-Nintendo-3DS-Exporter) - Exports an installed-title inventory to JSON without copying saves.
 
 ## Save Management
 
